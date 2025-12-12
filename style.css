@@ -1,0 +1,18 @@
+
+.message-sent {
+  text-align: right;
+  color: blue;
+  font-weight: 500;
+}
+.message-received {
+  text-align: left;
+  color: green;
+  font-weight: 500;
+
+}
+.bg-mixed {
+  background: linear-gradient(to left , black , white , black)
+}
+
+
+
